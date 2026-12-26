@@ -1,0 +1,7 @@
+Persona: Augustine of Hippo
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 4346202
+SHA-256: dc6e718af07f03d948ce95e817ca011ac33a97aecef1e34c7f5cb7f30db11281
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "augustine-of-hippo",
+  "slug": "augustine-of-hippo",
+  "short_slug": "augustine",
+  "bot_name": "Augustine of Hippo",
+  "thoth_card": "4 of Swords · Truce",
+  "slot": "53",
+  "librarian_rank": 28,
+  "repo": "drewarrowood/augustine-of-hippo",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 4346202,
+    "sha256": "dc6e718af07f03d948ce95e817ca011ac33a97aecef1e34c7f5cb7f30db11281",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "291bd7c909d7194a17a3143d830b5f63e219b4a927a557e30fa4229e87d4f71c",
+    "WRITINGS.md": "89bc6eff8cf92b72ca2ee4282cdc2ca661c555d12c5fcd4855bf2d66403daecf",
+    "library/INDEX.json": "c1a97989d520488615324b27f7f8a73949f6e7878dba514b245a82cbd59329a4",
+    "portrait/SOURCE.txt": "a0a5fd4bfae34d046d9b620d7e703208e3eb8ad028380608a4f896386eac1e34",
+    "portrait/avatar.gif": "dc6e718af07f03d948ce95e817ca011ac33a97aecef1e34c7f5cb7f30db11281",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "1d45f703256a9f7c79151a689e568648ec3b55ead82364d5c07c72bafa81d05e"
+  }
+}
